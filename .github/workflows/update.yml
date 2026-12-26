@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:              # 连续推送时排队跑，避免两次运行抢着提交
+  group: update
+  cancel-in-progress: false
+
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
@@ -37,4 +41,5 @@ jobs:
           TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S' > last_update.txt
           git add last_update.txt
           git commit -m "$MSG"
+          git pull --rebase
           git push
