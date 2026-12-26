@@ -265,6 +265,8 @@
     .muted { color: var(--text-3); }
     .up { color: var(--green); font-weight: 600; }
 
+    .m-more, .method-head { display: none; }
+    .m-more { width: 100%; padding: 14px 20px; border: 0; border-top: 0.5px solid var(--sep); background: transparent; color: var(--blue); font: inherit; font-size: 15px; text-align: center; cursor: pointer; }
     .note { font-size: 13px; color: var(--text-3); margin-top: 12px; padding: 0 4px; line-height: 1.6; }
 
     /* ── 综合评分榜 ── */
@@ -504,6 +506,17 @@
       display: grid; place-items: center; cursor: pointer; flex-shrink: 0; }
     .theme-btn:hover { color: var(--text-1); background: var(--seg-bg); }
     @media (max-width: 734px) {
+      /* 手机精简：说明类板块默认收起，点标题展开；排名、暂停的基金、总表只露前几行 */
+      [data-fold] > :first-child { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; margin-bottom: 0; }
+      [data-fold] > :first-child::after { content: ''; width: 9px; height: 9px; flex: none; margin-right: 6px; border: solid var(--text-3); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+      [data-fold].open > :first-child::after { transform: rotate(-135deg); }
+      [data-fold].open > :first-child { margin-bottom: 16px; }
+      [data-fold]:not(.open) > :not(:first-child) { display: none; }
+      section[data-fold] { padding-top: 28px; }
+      .method-head { font-size: 15px; font-weight: 600; margin-top: 16px; padding: 0 4px; }
+      #rank-body:not(.all) .rank-row:nth-child(n+6), .list:not(.all) > .plan-row.off, #fund-body .fund-row:nth-child(n+7) { display: none; }
+      .m-more { display: block; }
+      .all > .m-more { display: none; }
       .show-m { display: inline; }   /* 手机上隐藏了份额/状态列，改在代码后面用标签展示 */
       .nav-inner { gap: 12px; }
       #list-page { padding-top: 20px; }
@@ -548,7 +561,7 @@
 <main class="container" id="home-main">
 
   <!-- 场内 vs 场外 -->
-  <section id="basics">
+  <section id="basics" data-fold>
     <div class="sec-head"><h2 class="sec-title">场内 vs 场外</h2></div>
     <div class="two">
       <div class="card">
@@ -583,6 +596,8 @@
       <p class="sec-sub">用户使用量与信任度占一半，基金本身的质量占一半。每家公司只排一只（以 A 类为代表），人数类数据合并该公司所有人民币份额。</p>
     </div>
     <div class="list" id="rank-body"></div>
+    <div data-fold>
+    <div class="method-head">评分怎么算</div>
     <div class="method">
       <div class="card">
         <h4>用户使用量与信任度 <span>50%</span></h4>
@@ -600,15 +615,17 @@
       </div>
     </div>
     <p class="note">各项在同类中归一化为 0~100 分后加权；人数、额度、规模按对数计算。用户数据仅来自天天基金平台（支付宝数据不公开）。平均持有天数对 2023 年后成立的新基金偏低。整家公司全部暂停申购时，近 1 月定投人数无意义，按中位数计。缺失项按中位数计。权重为主观设定，排名仅供参考，不构成投资建议。</p>
+    </div>
   </section>
 
   <!-- 每日方案 -->
   <section id="plan">
     <div class="sec-head">
       <h2 class="sec-title">每日定投方案（满额版）</h2>
-      <p class="sec-sub">金额 = 该渠道最新单日上限，随数据自动更新。</p>
+      <p class="sec-sub">金额 = 该渠道最新单日上限，每天随公告自动更新。</p>
     </div>
     <div id="plan-body"></div>
+    <p class="note" id="plan-hint"></p>
     <p class="note">基金暂停申购时自动标灰并从合计中扣除。大成 / 万家 / 建信只走直销、不在支付宝重复买，避免"全渠道合并限额"导致拒单。</p>
   </section>
 
@@ -622,7 +639,7 @@
       <div class="row budget-row"><div class="row-val">≈ 1,000 元</div><div class="row-title">只开南方基金 App：021000 每天 50 元</div></div>
       <div class="row budget-row"><div class="row-val">≈ 3,000 元</div><div class="row-title">021000 每天 100 元 + 大成 000834 每天 50 元</div></div>
       <div class="row budget-row"><div class="row-val">≈ 5,000 元</div><div class="row-title">021000 每天 200 元 + 大成 000834 每天 50 元</div></div>
-      <div class="row budget-row"><div class="row-val">≈ 10,000 元</div><div class="row-title">上面的满额版</div></div>
+      <div class="row budget-row"><div class="row-val" id="budget-full">满额</div><div class="row-title">上面的满额版（按当前限额算）</div></div>
     </div>
   </section>
 
@@ -650,7 +667,7 @@
   </section>
 
   <!-- A vs C -->
-  <section id="ac">
+  <section id="ac" data-fold>
     <div class="sec-head"><h2 class="sec-title">A 类 vs C 类</h2></div>
     <div class="two">
       <div class="card">
@@ -667,7 +684,7 @@
   </section>
 
   <!-- 注意事项 -->
-  <section id="tips">
+  <section id="tips" data-fold>
     <div class="sec-head"><h2 class="sec-title">设置与执行注意事项</h2></div>
     <div class="card">
       <ol>
@@ -683,7 +700,7 @@
   </section>
 
   <!-- 场内 & 境外 -->
-  <section id="onexchange">
+  <section id="onexchange" data-fold>
     <div class="sec-head"><h2 class="sec-title">场内 ETF 与境外券商现状</h2></div>
     <div class="three">
       <div class="card">
@@ -701,7 +718,7 @@
       <div class="card">
         <span class="tag tag-blue">额度大</span>
         <h3>华宝纳斯达克精选（017436）</h3>
-        <p>场外、按净值成交，单日上限约 2000 元。但它是<strong>主动管理</strong>的基金，不完全跟踪纳指100，业绩取决于基金经理。</p>
+        <p>场外、按净值成交，<span id="watch-limit">有单日上限</span>。但它是<strong>主动管理</strong>的基金，不完全跟踪纳指100，业绩取决于基金经理。</p>
       </div>
     </div>
   </section>
@@ -713,7 +730,7 @@
     <p>数据来源</p>
     <ul>
       <li>申购状态 / 代销限额：天天基金，每天 09:00（北京时间）自动更新</li>
-      <li>直销限额：<a href="https://anxinletech.com/instrument-qdii.html" target="_blank" rel="noopener">安鑫乐 QDII 额度日报</a>，手动维护</li>
+      <li>直销限额：<a href="https://anxinletech.com/instrument-qdii.html" target="_blank" rel="noopener">安鑫乐 QDII 额度日报</a>（逐只核对基金公司公告），每天自动更新，<span id="direct-asof"></span></li>
       <li>政策与溢价：<a href="https://www.thepaper.cn/newsDetail_forward_33279647" target="_blank" rel="noopener">澎湃新闻</a>、<a href="https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-17/513100_20260917_CVNO.pdf" target="_blank" rel="noopener">上交所公告</a>、<a href="https://m.gelonghui.com/live/2651393" target="_blank" rel="noopener">格隆汇</a></li>
     </ul>
     <p>本站仅为信息整理，不构成任何投资建议。市场有风险，投资需谨慎。</p>
@@ -938,11 +955,17 @@ const KIT = (() => {
   }[s] || `<span class="tag tag-orange">${s || '未知'}</span>`);
 
   let DATA = null;
+  // 直销限额的数据日期（来源页的日期，不是抓取时间）；来源抓不到时写明停在哪天
+  function directAsof() {
+    const bad = (DATA.sources || []).some(s => s.name === '安鑫乐 直销限额' && !s.ok);
+    const old = (Date.now() - new Date(DATA.direct_updated_at + 'T00:00:00+08:00')) / 864e5 > 14;
+    return bad || old ? `直销限额停在 ${DATA.direct_updated_at}（来源暂时没更新，请以基金公司 App 为准）` : `直销限额截至 ${DATA.direct_updated_at}`;
+  }
   let filter = 'all';
 
   function planAmount(item, fund) {
     if (!fund || fund.status === '暂停') return 0;
-    const v = item.channel === 'direct' ? fund.direct_limit : fund.agency_limit;
+    const v = item.channel === 'direct' ? fund.direct_limit ?? fund.agency_limit : fund.agency_limit;   // 没有单独的直销额度 = 各渠道同一个上限
     return v || 0;
   }
 
@@ -975,8 +998,13 @@ const KIT = (() => {
         </div>`;
       }).join('');
       total += subtotal;
-      html += `<div class="group-label"><span>${g.label}</span><span class="group-sum">${active} 只 · ¥${fmt(subtotal)}/日</span></div><div class="list">${rows}</div>`;
+      html += `<div class="group-label"><span>${g.label}</span><span class="group-sum">${active} 只 · ¥${fmt(subtotal)}/日</span></div><div class="list">${rows}${active < items.length ? `<button class="m-more" data-more>显示暂停中的 ${items.length - active} 只</button>` : ''}</div>`;
     }
+    // 不在方案里、但直销额度不小的，提示一下（方案本身由人工决定，不自动加）
+    const inPlan = new Set(DATA.plan.map(p => p.code)), planCo = new Set(DATA.plan.map(p => byCode[p.code]?.company));
+    const extra = DATA.funds.filter(f => !inPlan.has(f.code) && !planCo.has(f.company) && f.status !== '暂停' && f.direct_limit >= 50);
+    document.getElementById('plan-hint').innerHTML = extra.length ? `方案之外还有直销额度：${extra.map(f => `<a href="#/item/fund/${f.code}">${f.name}（${f.code}）每日 ${fmt(f.direct_limit)} 元</a>`).join('、')}。` : '';
+    document.getElementById('budget-full').textContent = `≈ ${fmt(Math.round(total * 21 / 100) * 100)} 元`;
     document.getElementById('plan-body').innerHTML = html;
     document.getElementById('sum-day').textContent = `¥${fmt(total)}`;
     document.getElementById('sum-month').textContent = `¥${fmt(total * 21)}`;
@@ -1092,7 +1120,7 @@ const KIT = (() => {
           <div class="rank-sub">用户 ${Math.round(r.userScore)} · 基金 ${Math.round(r.fundScore)}</div>
         </div>
       </div>`;
-    }).join('');
+    }).join('') + (rows.length > 5 ? `<button class="m-more" data-more>展开全部 ${rows.length} 家</button>` : '');
   }
 
   const FILTERS = [['all', '全部'], ['open', '可定投'], ['direct', '直销更高'], ['paused', '暂停申购']];
@@ -1129,7 +1157,7 @@ const KIT = (() => {
     const paused = f.status === '暂停';
     const agency = paused ? '—' : f.direct_only ? '<span class="muted">不代销</span>' : (f.agency_limit != null ? `${fmt(f.agency_limit)} 元` : '—');
     const higher = f.direct_limit && (f.agency_limit == null || f.direct_limit > f.agency_limit);
-    const direct = paused ? '—' : f.direct_limit ? `<span class="${higher ? 'up' : ''}">${fmt(f.direct_limit)} 元</span>` : '<span class="muted">同代销</span>';
+    const direct = paused ? '—' : f.direct_limit === 0 ? '<span class="muted">暂停</span>' : f.direct_limit ? `<span class="${higher ? 'up' : ''}">${fmt(f.direct_limit)} 元</span>` : '<span class="muted">同代销</span>';
     return `<div class="row fund-row ${paused ? 'off' : ''}" data-kit-item="fund/${f.code}">
       <div class="row-main">
         <div class="row-title">${f.name}</div>
@@ -1157,7 +1185,7 @@ const KIT = (() => {
     more.textContent = `全部 ${rows.length} 只 →`;
     const open = DATA.funds.filter(f => f.status !== '暂停').length;
     document.getElementById('fund-note').textContent =
-      `共 ${DATA.funds.length} 只人民币份额，可申购 ${open} 只。直销限额手动更新于 ${DATA.direct_updated_at}，"同代销"表示未见直销单独额度。`;
+      `共 ${DATA.funds.length} 只人民币份额，可申购 ${open} 只。${directAsof()}，"同代销"表示公告没有给直销单独的额度。`;
   }
 
   document.getElementById('filters').addEventListener('click', e => {
@@ -1207,8 +1235,8 @@ const KIT = (() => {
       big: paused ? `<b style="color:var(--red)">暂停</b><span class="muted">申购</span>`
         : `<b>${fmt(limitOf(f))} 元</b><span class="muted">每日可买上限${r ? ` · 公司评分 ${Math.round(r.total)} 分` : ''}</span>`,
       body: KIT.sec('申购限额', KIT.kv([['状态', f.status], ['代销 / 日', paused ? '—' : f.direct_only ? '不代销' : f.agency_limit != null ? fmt(f.agency_limit) + ' 元' : ''],
-          ['直销 / 日', paused ? '—' : f.direct_limit ? fmt(f.direct_limit) + ' 元' : '同代销'], ['代销平台定投', f.direct_only ? '不代销' : f.dt_open ? '可以' : '暂不可'], ['申购费率（天天基金）', f.rate]])
-          + (f.status_raw ? `<p class="note">天天基金原文：${f.status_raw}${f.direct_limit ? ` · 直销限额手动更新于 ${DATA.direct_updated_at}` : ''}</p>` : ''))
+          ['直销 / 日', paused ? '—' : f.direct_limit === 0 ? '暂停' : f.direct_limit ? fmt(f.direct_limit) + ' 元' : '同代销'], ['代销平台定投', f.direct_only ? '不代销' : f.dt_open ? '可以' : '暂不可'], ['申购费率（天天基金）', f.rate]])
+          + (f.status_raw ? `<p class="note">天天基金原文：${f.status_raw}<br>${directAsof()}${f.direct_notice ? `，依据 <a href="${f.direct_notice.url}" target="_blank" rel="noopener">${f.direct_notice.date} 公告</a>` : ''}</p>` : ''))
         + KIT.sec('费用与规模', KIT.kv([['管理费', f.mgmt_fee != null ? f.mgmt_fee + '%' : ''], ['托管费', f.custody_fee != null ? f.custody_fee + '%' : ''],
           ['年费合计', fee != null ? fee.toFixed(2) + '%' : ''], ['规模', f.size != null ? f.size + ' 亿' : ''], ['年化跟踪误差', f.tracking_error != null ? f.tracking_error + '%' : '']]))
         + KIT.sec('净值与份额', KIT.kv([['单位净值', f.nav ? `${f.nav}` : ''], ['净值日期', f.nav_date], ['当前份额', yi(f.shares_now)], ['份额日期', f.shares_date],
@@ -1240,7 +1268,7 @@ const KIT = (() => {
     const flt = q.get('f') || 'all', by = q.get('sort') || 'default';
     const all = sortFunds(DATA.funds.filter(f => matches(f, flt)), by);
     const href = (f, s) => '#/list/funds?' + new URLSearchParams({ ...(f !== 'all' && { f }), ...(s !== 'default' && { sort: s }) });
-    box.innerHTML = KIT.shell({ title: '纳指100 场外基金', note: `${all.length} 只 · 限额更新于 ${DATA.updated_at || '—'}`,
+    box.innerHTML = KIT.shell({ title: '纳指100 场外基金', note: `${all.length} 只 · 代销更新于 ${(DATA.updated_at || '—').slice(0, 10)} · ${directAsof()}`,
       chips: FILTERS.map(([k, n]) => ({ text: n, href: href(k, by), on: k === flt, count: DATA.funds.filter(f => matches(f, k)).length })),
       sort: SORTS, sortVal: by,
       body: `<div class="list">${FUND_HEAD}${all.slice(0, listN).map(fundRow).join('') || EMPTY_ROW}</div>
@@ -1268,6 +1296,17 @@ const KIT = (() => {
     renderPlan();
     renderFunds();
   }
+
+  // ── 手机上的折叠：点标题展开说明板块，点按钮展开剩余行；从导航跳过来时自动展开 ──
+  document.addEventListener('click', e => {
+    const more = e.target.closest('[data-more]');
+    if (more) { more.parentElement.classList.add('all'); return; }
+    const head = e.target.closest('[data-fold] > :first-child');
+    if (head) { head.parentElement.classList.toggle('open'); return; }
+    const nav = e.target.closest('a[href^="#"]');
+    if (nav && !nav.hash.startsWith('#/')) document.querySelector(nav.hash + '[data-fold]')?.classList.add('open');
+  });
+  if (/^#[a-z]+$/.test(location.hash)) document.querySelector(location.hash + '[data-fold]')?.classList.add('open');
 
   // ── 深浅色切换（默认跟随系统）──
   const store = {
@@ -1301,7 +1340,10 @@ const KIT = (() => {
     .then(d => {
       DATA = d;
       RANK = null;
-      document.getElementById('updated').textContent = `限额更新于 ${d.updated_at || '—'}`;
+      document.getElementById('updated').textContent = `代销限额更新于 ${d.updated_at || '—'} · ${directAsof()}`;
+      document.getElementById('direct-asof').textContent = directAsof();
+      const w = /上限([\d.]+万?)元/.exec(d.watch?.status_raw || '');
+      if (d.watch) document.getElementById('watch-limit').textContent = /暂停/.test(d.watch.status_raw) ? `目前暂停申购（${d.watch.date}）` : w ? `单日上限 ${w[1]} 元（${d.watch.date}）` : `${d.watch.status_raw}（${d.watch.date}）`;
       render();
       KIT.boot();
     })

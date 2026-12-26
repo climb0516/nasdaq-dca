@@ -18,7 +18,7 @@
 
 - **场内 vs 场外**：两种买法的区别
 - **综合评分榜**：用户使用量与信任度（定投人数、自选人数、平均持有天数、份额增长）占 50%，基金属性（跟踪误差、费率、额度、规模）占 50%
-- **每日定投方案**：基金公司 App 直销 + 支付宝，满额约 500 元/日，金额随最新限额自动计算
+- **每日定投方案**：基金公司 App 直销 + 支付宝，金额随最新限额自动计算
 - **按预算缩减**：1000 / 3000 / 5000 / 10000 元每月的配法
 - **限额总表**：全部人民币份额纳指100 场外基金，可按"可定投 / 直销更高 / 暂停"筛选
 - **A 类 vs C 类、注意事项、场内 ETF 溢价与境外券商现状**
@@ -53,7 +53,7 @@ GitHub Pages (index.html)
 | 天天基金 `FundMNHolderStructure` | 接口 | 每只 1 次 | 持有人结构（半年报），取最新与往前第 2 期的总份额 `ZFE` |
 | 天天基金档案页 `jbgk_<代码>.html` | 网页解析（正则） | 每只 1 次 | 管理费率、托管费率 |
 | 天天基金跟踪页 `tsdata_<代码>.html` | 网页解析（正则） | 每只 1 次 | 年化跟踪误差（纳斯达克指数那一项） |
-| [安鑫乐 QDII 额度日报](https://anxinletech.com/instrument-qdii.html) | 人工查阅 | — | 基金公司直销单日上限，手动写入 `direct_limit` 和 `direct_updated_at` |
+| [安鑫乐 QDII 额度日报](https://anxinletech.com/instrument-qdii.html) | 静态网页解析（`fetch_direct()`），每天 1 次 | data.json 中全部基金 | 对方逐只核对基金公司公告、每交易日更新，robots 允许抓取。写入 `direct_limit`（null = 没有单独的直销额度，0 = 直销也暂停）、`direct_notice`（公告日期和链接）、`direct_updated_at`（该页的数据日期，不是抓取时间） |
 
 - 接口地址常量在 `scraper.py` 顶部：`API`、`API_USER`、`API_HOLDER`、`PAGE_BASIC`、`PAGE_TRACK`；每次请求前固定休眠 `PAUSE = 0.4` 秒防限流，超时 15 秒，User-Agent 为 `curl/8.7.1`。
 - **基金清单不由爬虫发现**：`main()` 只遍历 `data.json` 里的 `funds` 数组。新增基金 = 在 `funds` 里手动加一条（至少填 `code` / `name` / `company` / `share` / `direct_limit` / `direct_only`），下次运行自动补齐其余字段；删除基金 = 直接删掉该条，并检查 `plan` 里是否引用了它。
@@ -61,7 +61,6 @@ GitHub Pages (index.html)
 
 | 字段 | 更新方式 |
 |------|----------|
-| 直销单日上限 `direct_limit` | 手动改 `data.json`，同时更新 `direct_updated_at` |
 | 是否只直销不代销 `direct_only` | 手动改 `data.json` |
 | 每日定投方案 `plan` | 手动改 `data.json` |
 | 按预算缩减（1000 / 3000 / 5000 / 10000 元） | 写死在 `index.html` 的 `#budget` 区块 |
@@ -91,6 +90,10 @@ GitHub Pages (index.html)
 - `update_holder()`：持有人结构按日期 `FSRQ` 倒序，`shares_now` = 第 1 期，`shares_1y_ago` = 第 3 期（两个半年报之前，约一年前），不足 3 期为 `null`。
 - `update_fees()`：去 HTML 标签后匹配 `管理费率 x%`、`托管费率 x%`，两者都要匹配到才写入。
 - `update_tracking()`：匹配 `同类平均跟踪误差 … 纳斯达克…指数 x%`。
+
+**直销限额 `update_direct()`**：匹配不到 80% 的基金、一只直销额度都没有、没有数据日期、或日期比已有的旧，都视为来源异常，保留旧值和旧日期，并在 `sources` 里记 `ok: false`。
+
+**手机端**：说明类板块（`data-fold`）默认收起、点标题展开；评分榜先露 5 家，暂停的方案和总表第 7 行以后收起。
 
 **容错**：每只基金的 4 组附加数据和主接口各自 try/except，失败打印 `[KEEP]` 并保留旧值；只要有 ≥1 只基金主接口成功，才刷新 `updated_at`。
 
@@ -122,7 +125,7 @@ GitHub Pages (index.html)
 ```
 {
   "updated_at": "2026-10-22 12:51",        // 爬虫最后一次成功更新（北京时间）
-  "direct_updated_at": "2026-10-08",       // 直销限额人工更新日期
+  "direct_updated_at": "2026-10-08",       // 直销限额的数据日期（来源页日期）
   "plan": [ { "code": "021000", "channel": "direct", "app": "南方基金 App" }, ... ],
   "funds": [ ... ]                          // 当前 41 只
 }
@@ -139,7 +142,7 @@ GitHub Pages (index.html)
   "status": "暂停",                 // 限额 / 开放 / 暂停
   "status_raw": "暂停申购(单日投资上限10元)",
   "agency_limit": null,             // 代销单日上限（元），暂停时为 null
-  "direct_limit": null,             // 直销单日上限（元），手动维护
+  "direct_limit": null,             // 直销单日上限（元），自动更新
   "direct_only": false,             // 是否只在基金公司直销
   "dt_open": false,                 // 是否开放定投
   "rate": "0.13%",                  // 申购费率
@@ -177,7 +180,7 @@ GitHub Pages (index.html)
 - 每日定投方案按最新限额自动计算日 / 月 / 年合计，买不到的行置灰。
 - 综合评分榜按公司排名，展示用户分、基金分、总分，缺失项标注。
 - 限额总表 4 个筛选 + 5 种排序，首页 10 条，其余进列表页。
-- 页头显示 `updated_at`（限额更新时间）和 `direct_updated_at`（直销限额手动更新日期）。
+- 页头显示 `updated_at`（限额更新时间）和 `direct_updated_at`（直销限额数据日期；来源失败或超过 14 天没更新时写明「停在某日」）。
 
 ---
 

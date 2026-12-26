@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 15:04",
-  "direct_updated_at": "2026-10-08",
+  "updated_at": "2026-12-26 21:44",
+  "direct_updated_at": "2026-12-25",
   "plan": [
     {
       "code": "021000",
@@ -66,8 +66,8 @@
       "direct_only": false,
       "dt_open": true,
       "rate": "0.13%",
-      "nav": "7.6019",
-      "nav_date": "2026-12-23",
+      "nav": "7.635",
+      "nav_date": "2026-12-24",
       "size": 122.8,
       "fav_count": 425529.0,
       "dt_count": 442411.0,
@@ -77,7 +77,11 @@
       "shares_1y_ago": 1381805987.97,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.01
+      "tracking_error": 1.01,
+      "direct_notice": {
+        "date": "2026-12-04",
+        "url": "https://fund.eastmoney.com/gonggao/270042,AN202612041832362004.html"
+      }
     },
     {
       "code": "006479",
@@ -91,18 +95,22 @@
       "direct_only": false,
       "dt_open": true,
       "rate": "0.00%",
-      "nav": "7.4644",
-      "nav_date": "2026-12-23",
+      "nav": "7.4969",
+      "nav_date": "2026-12-24",
       "size": 64.6,
-      "fav_count": 215324.0,
-      "dt_count": 135367.0,
-      "avg_hold": 179.39,
+      "fav_count": 215350.0,
+      "dt_count": 146078.0,
+      "avg_hold": 179.41,
       "shares_now": 780957498.57,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 880684033.24,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.01
+      "tracking_error": 1.01,
+      "direct_notice": {
+        "date": "2026-12-04",
+        "url": "https://fund.eastmoney.com/gonggao/006479,AN202612041832362004.html"
+      }
     },
     {
       "code": "021778",
@@ -112,7 +120,7 @@
       "status": "限额",
       "status_raw": "限大额",
       "agency_limit": null,
-      "direct_limit": null,
+      "direct_limit": 200,
       "direct_only": false,
       "dt_open": false,
       "rate": null,
@@ -127,7 +135,11 @@
       "shares_1y_ago": 57879153.52,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.01
+      "tracking_error": 1.01,
+      "direct_notice": {
+        "date": "2026-12-04",
+        "url": "https://fund.eastmoney.com/gonggao/021778,AN202612041832362004.html"
+      }
     },
     {
       "code": "000834",
@@ -137,7 +149,7 @@
       "status": "限额",
       "status_raw": "限大额(单日投资上限5元)",
       "agency_limit": 5,
-      "direct_limit": 100,
+      "direct_limit": 50,
       "direct_only": false,
       "dt_open": true,
       "rate": "0.12%",
@@ -152,7 +164,11 @@
       "shares_1y_ago": 714464209.08,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.04
+      "tracking_error": 1.04,
+      "direct_notice": {
+        "date": "2026-11-27",
+        "url": "https://fund.eastmoney.com/gonggao/000834,AN202611271832088827.html"
+      }
     },
     {
       "code": "008971",
@@ -162,22 +178,26 @@
       "status": "限额",
       "status_raw": "限大额(单日投资上限5元)",
       "agency_limit": 5,
-      "direct_limit": 100,
+      "direct_limit": 50,
       "direct_only": false,
       "dt_open": true,
       "rate": "0.00%",
       "nav": "5.784",
       "nav_date": "2026-12-24",
       "size": 11.1,
-      "fav_count": 38545.0,
-      "dt_count": 131174.0,
-      "avg_hold": 117.12,
+      "fav_count": 38575.0,
+      "dt_count": 131356.0,
+      "avg_hold": 117.11,
       "shares_now": 171941753.84,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 159610257.03,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.04
+      "tracking_error": 1.04,
+      "direct_notice": {
+        "date": "2026-11-27",
+        "url": "https://fund.eastmoney.com/gonggao/008971,AN202611271832088827.html"
+      }
     },
     {
       "code": "161130",
@@ -191,18 +211,22 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.12%",
-      "nav": "4.1889",
-      "nav_date": "2026-12-23",
+      "nav": "4.2061",
+      "nav_date": "2026-12-24",
       "size": 17.4,
-      "fav_count": 82033.0,
+      "fav_count": 82085.0,
       "dt_count": 0.0,
-      "avg_hold": 284.47,
+      "avg_hold": 284.52,
       "shares_now": 389850569.47,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 260205913.6,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.57
+      "tracking_error": 1.57,
+      "direct_notice": {
+        "date": "2026-03-19",
+        "url": "https://fund.eastmoney.com/gonggao/161130,AN202603181820618456.html"
+      }
     },
     {
       "code": "012870",
@@ -216,8 +240,8 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.00%",
-      "nav": "4.0631",
-      "nav_date": "2026-12-22",
+      "nav": "4.1281",
+      "nav_date": "2026-12-24",
       "size": 1.6,
       "fav_count": 12000.0,
       "dt_count": 0.0,
@@ -227,7 +251,11 @@
       "shares_1y_ago": 9645902.51,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.57
+      "tracking_error": 1.57,
+      "direct_notice": {
+        "date": "2026-03-19",
+        "url": "https://fund.eastmoney.com/gonggao/012870,AN202603181820618456.html"
+      }
     },
     {
       "code": "539001",
@@ -252,32 +280,40 @@
       "shares_1y_ago": 237870464.19,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 2.32
+      "tracking_error": 2.32,
+      "direct_notice": {
+        "date": "2026-08-19",
+        "url": "https://fund.eastmoney.com/gonggao/539001,AN202608191828132673.html"
+      }
     },
     {
       "code": "012752",
       "name": "建信纳斯达克100指数C",
       "company": "建信",
       "share": "C",
-      "status": "暂停",
-      "status_raw": "暂停申购(单日投资上限10元)",
-      "agency_limit": null,
+      "status": "限额",
+      "status_raw": "限大额(单日投资上限10元)",
+      "agency_limit": 10,
       "direct_limit": 50,
       "direct_only": false,
       "dt_open": true,
       "rate": "0.00%",
-      "nav": "3.1085",
-      "nav_date": "2026-12-22",
+      "nav": "3.1462",
+      "nav_date": "2026-12-24",
       "size": 23.6,
-      "fav_count": 55682.0,
-      "dt_count": 173813.0,
-      "avg_hold": 126.37,
+      "fav_count": 55690.0,
+      "dt_count": 174199.0,
+      "avg_hold": 126.36,
       "shares_now": 375238084.48,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 184752852.55,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 2.32
+      "tracking_error": 2.32,
+      "direct_notice": {
+        "date": "2026-08-19",
+        "url": "https://fund.eastmoney.com/gonggao/012752,AN202608191828132673.html"
+      }
     },
     {
       "code": "023422",
@@ -291,8 +327,8 @@
       "direct_only": false,
       "dt_open": true,
       "rate": "0.00%",
-      "nav": "3.1504",
-      "nav_date": "2026-12-23",
+      "nav": "3.1611",
+      "nav_date": "2026-12-24",
       "size": 1.2,
       "fav_count": 10692.0,
       "dt_count": 74267.0,
@@ -302,7 +338,11 @@
       "shares_1y_ago": 1575557.16,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 2.32
+      "tracking_error": 2.32,
+      "direct_notice": {
+        "date": "2026-08-19",
+        "url": "https://fund.eastmoney.com/gonggao/023422,AN202608191828132673.html"
+      }
     },
     {
       "code": "040046",
@@ -319,15 +359,19 @@
       "nav": "7.6912",
       "nav_date": "2026-12-24",
       "size": 63.4,
-      "fav_count": 211622.0,
+      "fav_count": 211634.0,
       "dt_count": 0.0,
-      "avg_hold": 268.9,
+      "avg_hold": 268.88,
       "shares_now": 683684990.32,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 681812894.48,
       "mgmt_fee": 0.6,
       "custody_fee": 0.2,
-      "tracking_error": 0.99
+      "tracking_error": 0.99,
+      "direct_notice": {
+        "date": "2026-10-20",
+        "url": "https://fund.eastmoney.com/gonggao/040046,AN202610201830698096.html"
+      }
     },
     {
       "code": "014978",
@@ -352,7 +396,11 @@
       "shares_1y_ago": 183829808.73,
       "mgmt_fee": 0.6,
       "custody_fee": 0.2,
-      "tracking_error": 0.99
+      "tracking_error": 0.99,
+      "direct_notice": {
+        "date": "2026-10-20",
+        "url": "https://fund.eastmoney.com/gonggao/014978,AN202610201830698096.html"
+      }
     },
     {
       "code": "015299",
@@ -366,10 +414,10 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.12%",
-      "nav": "1.9236",
-      "nav_date": "2026-12-23",
+      "nav": "1.9264",
+      "nav_date": "2026-12-24",
       "size": 3.3,
-      "fav_count": 18579.0,
+      "fav_count": 18630.0,
       "dt_count": 0.0,
       "avg_hold": 183.72,
       "shares_now": 153677212.42,
@@ -377,7 +425,11 @@
       "shares_1y_ago": 151549379.3,
       "mgmt_fee": 0.6,
       "custody_fee": 0.2,
-      "tracking_error": 2.57
+      "tracking_error": 2.57,
+      "direct_notice": {
+        "date": "2026-08-07",
+        "url": "https://fund.eastmoney.com/gonggao/015299,AN202608071827734257.html"
+      }
     },
     {
       "code": "015300",
@@ -394,7 +446,7 @@
       "nav": "1.8995",
       "nav_date": "2026-12-24",
       "size": 1.6,
-      "fav_count": 16334.0,
+      "fav_count": 16344.0,
       "dt_count": 0.0,
       "avg_hold": 81.81,
       "shares_now": 81048413.24,
@@ -402,7 +454,11 @@
       "shares_1y_ago": 98263358.16,
       "mgmt_fee": 0.6,
       "custody_fee": 0.2,
-      "tracking_error": 2.57
+      "tracking_error": 2.57,
+      "direct_notice": {
+        "date": "2026-08-07",
+        "url": "https://fund.eastmoney.com/gonggao/015300,AN202608071827734257.html"
+      }
     },
     {
       "code": "016055",
@@ -427,7 +483,11 @@
       "shares_1y_ago": 532126950.19,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.62
+      "tracking_error": 1.62,
+      "direct_notice": {
+        "date": "2025-09-27",
+        "url": "https://fund.eastmoney.com/gonggao/016055,AN202509271751405684.html"
+      }
     },
     {
       "code": "016057",
@@ -452,7 +512,11 @@
       "shares_1y_ago": 457575421.99,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.62
+      "tracking_error": 1.62,
+      "direct_notice": {
+        "date": "2025-09-27",
+        "url": "https://fund.eastmoney.com/gonggao/016057,AN202509271751405684.html"
+      }
     },
     {
       "code": "024237",
@@ -469,7 +533,7 @@
       "nav": "1.9978",
       "nav_date": "2026-12-24",
       "size": 1.6,
-      "fav_count": 1285.0,
+      "fav_count": 1284.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 78379305.98,
@@ -477,32 +541,40 @@
       "shares_1y_ago": 1632169.11,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.62
+      "tracking_error": 1.62,
+      "direct_notice": {
+        "date": "2025-11-21",
+        "url": "https://fund.eastmoney.com/gonggao/024237,AN202511211785379194.html"
+      }
     },
     {
       "code": "016452",
       "name": "南方纳斯达克100指数A",
       "company": "南方",
       "share": "A",
-      "status": "暂停",
-      "status_raw": "暂停申购(单日投资上限10元)",
-      "agency_limit": null,
+      "status": "限额",
+      "status_raw": "限大额(单日投资上限10元)",
+      "agency_limit": 10,
       "direct_limit": null,
       "direct_only": false,
-      "dt_open": false,
+      "dt_open": true,
       "rate": "0.12%",
-      "nav": "2.1212",
-      "nav_date": "2026-12-22",
+      "nav": "2.1559",
+      "nav_date": "2026-12-24",
       "size": 67.3,
-      "fav_count": 134620.0,
-      "dt_count": 712262.0,
-      "avg_hold": 120.75,
+      "fav_count": 134695.0,
+      "dt_count": 712921.0,
+      "avg_hold": 120.77,
       "shares_now": 2632155072.24,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 590830954.5,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.52
+      "tracking_error": 1.52,
+      "direct_notice": {
+        "date": "2026-07-08",
+        "url": "https://fund.eastmoney.com/gonggao/016452,AN202607081826816306.html"
+      }
     },
     {
       "code": "016453",
@@ -527,7 +599,11 @@
       "shares_1y_ago": 1006506824.52,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.52
+      "tracking_error": 1.52,
+      "direct_notice": {
+        "date": "2026-07-08",
+        "url": "https://fund.eastmoney.com/gonggao/016453,AN202607081826816306.html"
+      }
     },
     {
       "code": "021000",
@@ -541,10 +617,10 @@
       "direct_only": true,
       "dt_open": false,
       "rate": null,
-      "nav": "2.1211",
-      "nav_date": "2026-12-22",
+      "nav": "2.1558",
+      "nav_date": "2026-12-24",
       "size": 40.8,
-      "fav_count": 7926.0,
+      "fav_count": 7959.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 1328991135.6,
@@ -552,7 +628,11 @@
       "shares_1y_ago": 23895055.51,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.52
+      "tracking_error": 1.52,
+      "direct_notice": {
+        "date": "2026-07-20",
+        "url": "https://fund.eastmoney.com/gonggao/021000,AN202607201827139668.html"
+      }
     },
     {
       "code": "016532",
@@ -566,8 +646,8 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.10%",
-      "nav": "2.0498",
-      "nav_date": "2026-12-23",
+      "nav": "2.0581",
+      "nav_date": "2026-12-24",
       "size": 19.9,
       "fav_count": 34995.0,
       "dt_count": 0.0,
@@ -577,7 +657,11 @@
       "shares_1y_ago": 747268744.99,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.63
+      "tracking_error": 1.63,
+      "direct_notice": {
+        "date": "2026-02-03",
+        "url": "https://fund.eastmoney.com/gonggao/016532,AN202602031819507007.html"
+      }
     },
     {
       "code": "016533",
@@ -594,7 +678,7 @@
       "nav": "2.0332",
       "nav_date": "2026-12-24",
       "size": 15.4,
-      "fav_count": 27987.0,
+      "fav_count": 27993.0,
       "dt_count": 0.0,
       "avg_hold": 123.26,
       "shares_now": 742482216.01,
@@ -602,7 +686,11 @@
       "shares_1y_ago": 879611991.79,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.62
+      "tracking_error": 1.62,
+      "direct_notice": {
+        "date": "2026-02-03",
+        "url": "https://fund.eastmoney.com/gonggao/016533,AN202602031819507007.html"
+      }
     },
     {
       "code": "021838",
@@ -627,7 +715,11 @@
       "shares_1y_ago": 1997326.61,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.63
+      "tracking_error": 1.63,
+      "direct_notice": {
+        "date": "2026-02-03",
+        "url": "https://fund.eastmoney.com/gonggao/021838,AN202602031819507007.html"
+      }
     },
     {
       "code": "018043",
@@ -652,7 +744,11 @@
       "shares_1y_ago": 987016895.04,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.63
+      "tracking_error": 1.63,
+      "direct_notice": {
+        "date": "2026-09-18",
+        "url": "https://fund.eastmoney.com/gonggao/018043,AN202609181829590491.html"
+      }
     },
     {
       "code": "018044",
@@ -666,35 +762,39 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.00%",
-      "nav": "1.8947",
-      "nav_date": "2026-12-23",
+      "nav": "1.9025",
+      "nav_date": "2026-12-24",
       "size": 31.7,
-      "fav_count": 52852.0,
+      "fav_count": 52860.0,
       "dt_count": 0.0,
-      "avg_hold": 107.3,
+      "avg_hold": 107.38,
       "shares_now": 1410909707.5,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 1574988392.16,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.63
+      "tracking_error": 1.63,
+      "direct_notice": {
+        "date": "2026-09-18",
+        "url": "https://fund.eastmoney.com/gonggao/018044,AN202609181829590491.html"
+      }
     },
     {
       "code": "022525",
       "name": "天弘纳斯达克100指数D",
       "company": "天弘",
       "share": "D",
-      "status": "暂停",
-      "status_raw": "暂停申购",
+      "status": "限额",
+      "status_raw": "限大额",
       "agency_limit": null,
       "direct_limit": null,
       "direct_only": false,
       "dt_open": false,
       "rate": null,
-      "nav": "1.8907",
-      "nav_date": "2026-12-23",
+      "nav": "1.8984",
+      "nav_date": "2026-12-24",
       "size": 1.6,
-      "fav_count": 3908.0,
+      "fav_count": 3960.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 82303819.08,
@@ -702,7 +802,11 @@
       "shares_1y_ago": 103802478.17,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 1.63
+      "tracking_error": 1.63,
+      "direct_notice": {
+        "date": "2026-09-28",
+        "url": "https://fund.eastmoney.com/gonggao/022525,AN202609181829590491.html"
+      }
     },
     {
       "code": "018966",
@@ -727,7 +831,11 @@
       "shares_1y_ago": 342857143.66,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.76
+      "tracking_error": 1.76,
+      "direct_notice": {
+        "date": "2026-09-24",
+        "url": "https://fund.eastmoney.com/gonggao/018966,AN202609241829835607.html"
+      }
     },
     {
       "code": "018967",
@@ -752,7 +860,11 @@
       "shares_1y_ago": 499627806.24,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.76
+      "tracking_error": 1.76,
+      "direct_notice": {
+        "date": "2026-09-24",
+        "url": "https://fund.eastmoney.com/gonggao/018967,AN202609241829835607.html"
+      }
     },
     {
       "code": "021773",
@@ -777,7 +889,11 @@
       "shares_1y_ago": 169621250.38,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.76
+      "tracking_error": 1.76,
+      "direct_notice": {
+        "date": "2026-09-24",
+        "url": "https://fund.eastmoney.com/gonggao/021773,AN202609241829835607.html"
+      }
     },
     {
       "code": "019172",
@@ -787,7 +903,7 @@
       "status": "暂停",
       "status_raw": "暂停申购(单日投资上限1元)",
       "agency_limit": null,
-      "direct_limit": null,
+      "direct_limit": 0,
       "direct_only": false,
       "dt_open": true,
       "rate": "0.12%",
@@ -802,7 +918,11 @@
       "shares_1y_ago": 391270027.91,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 2.14
+      "tracking_error": 2.14,
+      "direct_notice": {
+        "date": "2026-07-27",
+        "url": "https://fund.eastmoney.com/gonggao/019172,AN202607241827315717.html"
+      }
     },
     {
       "code": "019173",
@@ -827,7 +947,11 @@
       "shares_1y_ago": 238346953.75,
       "mgmt_fee": 0.5,
       "custody_fee": 0.1,
-      "tracking_error": 2.14
+      "tracking_error": 2.14,
+      "direct_notice": {
+        "date": "2026-07-27",
+        "url": "https://fund.eastmoney.com/gonggao/019173,AN202607241827315717.html"
+      }
     },
     {
       "code": "019441",
@@ -837,47 +961,55 @@
       "status": "限额",
       "status_raw": "限大额(单日投资上限5元)",
       "agency_limit": 5,
-      "direct_limit": 100,
+      "direct_limit": null,
       "direct_only": false,
       "dt_open": true,
       "rate": "0.10%",
       "nav": "1.593",
       "nav_date": "2026-12-24",
       "size": 14.9,
-      "fav_count": 48118.0,
-      "dt_count": 283284.0,
-      "avg_hold": 100.42,
+      "fav_count": 48211.0,
+      "dt_count": 284077.0,
+      "avg_hold": 100.43,
       "shares_now": 559025737.51,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 177046252.32,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 2.29
+      "tracking_error": 2.29,
+      "direct_notice": {
+        "date": "2026-12-11",
+        "url": "https://fund.eastmoney.com/gonggao/019441,AN202612111832598295.html"
+      }
     },
     {
       "code": "019442",
       "name": "万家纳斯达克100指数C",
       "company": "万家",
       "share": "C",
-      "status": "暂停",
-      "status_raw": "暂停申购(单日投资上限5元)",
-      "agency_limit": null,
-      "direct_limit": 100,
+      "status": "限额",
+      "status_raw": "限大额(单日投资上限5元)",
+      "agency_limit": 5,
+      "direct_limit": null,
       "direct_only": false,
-      "dt_open": false,
+      "dt_open": true,
       "rate": "0.00%",
-      "nav": "1.5568",
-      "nav_date": "2026-12-22",
+      "nav": "1.5817",
+      "nav_date": "2026-12-24",
       "size": 7.0,
-      "fav_count": 29027.0,
-      "dt_count": 124526.0,
+      "fav_count": 29060.0,
+      "dt_count": 124994.0,
       "avg_hold": 97.37,
       "shares_now": 249223625.97,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 142359719.31,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 2.29
+      "tracking_error": 2.29,
+      "direct_notice": {
+        "date": "2026-12-11",
+        "url": "https://fund.eastmoney.com/gonggao/019442,AN202612111832598295.html"
+      }
     },
     {
       "code": "019524",
@@ -891,18 +1023,22 @@
       "direct_only": false,
       "dt_open": true,
       "rate": "0.12%",
-      "nav": "1.5511",
-      "nav_date": "2026-12-23",
+      "nav": "1.5574",
+      "nav_date": "2026-12-24",
       "size": 8.1,
-      "fav_count": 27503.0,
-      "dt_count": 114009.0,
-      "avg_hold": 138.54,
+      "fav_count": 27572.0,
+      "dt_count": 115284.0,
+      "avg_hold": 138.6,
       "shares_now": 480590370.6,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 363259559.6,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.7
+      "tracking_error": 1.7,
+      "direct_notice": {
+        "date": "2026-09-22",
+        "url": "https://fund.eastmoney.com/gonggao/019524,AN202609221829732369.html"
+      }
     },
     {
       "code": "019525",
@@ -927,7 +1063,11 @@
       "shares_1y_ago": 470256713.79,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.69
+      "tracking_error": 1.69,
+      "direct_notice": {
+        "date": "2026-09-22",
+        "url": "https://fund.eastmoney.com/gonggao/019525,AN202609221829732369.html"
+      }
     },
     {
       "code": "022664",
@@ -944,15 +1084,19 @@
       "nav": "1.5549",
       "nav_date": "2026-12-24",
       "size": 0.6,
-      "fav_count": 7133.0,
-      "dt_count": 14419.0,
+      "fav_count": 7153.0,
+      "dt_count": 14490.0,
       "avg_hold": 97.04,
       "shares_now": 35245542.54,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 8648139.56,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.69
+      "tracking_error": 1.69,
+      "direct_notice": {
+        "date": "2026-09-22",
+        "url": "https://fund.eastmoney.com/gonggao/022664,AN202609221829732369.html"
+      }
     },
     {
       "code": "019547",
@@ -966,18 +1110,22 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.12%",
-      "nav": "1.4874",
-      "nav_date": "2026-12-23",
+      "nav": "1.4932",
+      "nav_date": "2026-12-24",
       "size": 23.2,
-      "fav_count": 36812.0,
+      "fav_count": 36824.0,
       "dt_count": 0.0,
-      "avg_hold": 110.44,
+      "avg_hold": 110.52,
       "shares_now": 1345815443.55,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 602637050.57,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 2.05
+      "tracking_error": 2.05,
+      "direct_notice": {
+        "date": "2026-10-14",
+        "url": "https://fund.eastmoney.com/gonggao/019547,AN202610141830429114.html"
+      }
     },
     {
       "code": "019548",
@@ -991,8 +1139,8 @@
       "direct_only": false,
       "dt_open": false,
       "rate": "0.00%",
-      "nav": "1.455",
-      "nav_date": "2026-12-22",
+      "nav": "1.4752",
+      "nav_date": "2026-12-24",
       "size": 14.5,
       "fav_count": 26232.0,
       "dt_count": 0.0,
@@ -1002,7 +1150,11 @@
       "shares_1y_ago": 613112388.87,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 2.05
+      "tracking_error": 2.05,
+      "direct_notice": {
+        "date": "2026-10-14",
+        "url": "https://fund.eastmoney.com/gonggao/019548,AN202610141830429114.html"
+      }
     },
     {
       "code": "019736",
@@ -1019,15 +1171,19 @@
       "nav": "1.4074",
       "nav_date": "2026-12-24",
       "size": 14.5,
-      "fav_count": 35557.0,
-      "dt_count": 243586.0,
-      "avg_hold": 106.31,
+      "fav_count": 35633.0,
+      "dt_count": 245518.0,
+      "avg_hold": 106.17,
       "shares_now": 692823443.31,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 326776851.87,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.87
+      "tracking_error": 1.87,
+      "direct_notice": {
+        "date": "2026-09-24",
+        "url": "https://fund.eastmoney.com/gonggao/019736,AN202609241829831132.html"
+      }
     },
     {
       "code": "019737",
@@ -1052,7 +1208,11 @@
       "shares_1y_ago": 247757390.97,
       "mgmt_fee": 0.5,
       "custody_fee": 0.15,
-      "tracking_error": 1.87
+      "tracking_error": 1.87,
+      "direct_notice": {
+        "date": "2026-09-24",
+        "url": "https://fund.eastmoney.com/gonggao/019737,AN202609241829831132.html"
+      }
     },
     {
       "code": "160213",
@@ -1069,15 +1229,38 @@
       "nav": "4.19",
       "nav_date": "2026-12-24",
       "size": 28.8,
-      "fav_count": 214264.0,
-      "dt_count": 102185.0,
-      "avg_hold": 334.34,
+      "fav_count": 214373.0,
+      "dt_count": 118524.0,
+      "avg_hold": 334.29,
       "shares_now": 472284533.89,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 292993564.44,
       "mgmt_fee": 0.8,
       "custody_fee": 0.2,
-      "tracking_error": 1.11
+      "tracking_error": 1.11,
+      "direct_notice": {
+        "date": "2026-12-12",
+        "url": "https://fund.eastmoney.com/gonggao/160213,AN202612121832640380.html"
+      }
+    }
+  ],
+  "watch": {
+    "code": "017436",
+    "status_raw": "限大额(单日投资上限200元)",
+    "date": "2026-12-26"
+  },
+  "sources": [
+    {
+      "name": "天天基金 申购状态",
+      "ok": true,
+      "count": 41,
+      "updated": "2026-12-26T21:44:34+08:00"
+    },
+    {
+      "name": "安鑫乐 直销限额",
+      "ok": true,
+      "count": 41,
+      "updated": "2026-12-26T21:44:34+08:00"
     }
   ]
 }

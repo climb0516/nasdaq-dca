@@ -6,9 +6,11 @@
 - 用户数据：fav_count（自选人数）/ dt_count（近1月定投人数）/ avg_hold（平均持有天数）
 - 份额变化：shares_now / shares_1y_ago / shares_date（持有人结构，半年报更新）
 - 基金属性：mgmt_fee / custody_fee（年费率 %）/ tracking_error（年化跟踪误差 %）
-- 手动维护：direct_limit（基金公司直销限额，接口无此字段）
+- 直销限额：direct_limit / direct_notice，安鑫乐「QDII额度日报」静态页（逐只核对基金公司公告，每交易日更新）；
+  direct_updated_at 是该页的数据日期，不是抓取时间；抓取失败时两者都不动，页面据此写明「停在某日」
 任一数据源失败时保留该部分旧数据，不清空。
 """
+import html
 import json
 import re
 import time
@@ -23,6 +25,8 @@ API_USER = "https://fundmobapi.eastmoney.com/FundMNewApi/FundMNUniqueInfo?" + MO
 API_HOLDER = "https://fundmobapi.eastmoney.com/FundMNewApi/FundMNHolderStructure?" + MOB
 PAGE_BASIC = "https://fundf10.eastmoney.com/jbgk_{code}.html"
 PAGE_TRACK = "https://fundf10.eastmoney.com/tsdata_{code}.html"
+PAGE_DIRECT = "https://anxinletech.com/instrument-qdii.html"
+WATCH = "017436"            # 不在总表里、只在页面卡片里提到的华宝纳斯达克精选
 BJ = timezone(timedelta(hours=8))
 HEADERS = {"User-Agent": "curl/8.7.1", "Accept": "*/*"}
 PAUSE = 0.4  # 请求间隔，防止被限流
@@ -110,6 +114,53 @@ def update_tracking(fund):
     fund["tracking_error"] = float(m.group(1))
 
 
+def yuan(s):
+    """'50元' -> 50；'1.5万元' -> 15000；没有金额 -> None"""
+    m = re.search(r"([\d.]+)\s*(万)?元", s)
+    if not m:
+        return None
+    v = float(m.group(1)) * (10000 if m.group(2) else 1)
+    return int(v) if v == int(v) else v
+
+
+def fetch_direct():
+    """安鑫乐额度日报 → (数据日期, {代码: {"limit": 直销单日上限, "notice": {date, url}}})。
+    limit：页面分列了代销 / 直销时取直销那一档（0 = 直销也不能买）；只给一个数或暂停时为 None，表示没有单独的直销额度"""
+    t = get(PAGE_DIRECT)
+    day = re.search(r"最新一期\s*·\s*(20\d\d-\d\d-\d\d)", re.sub(r"<[^>]+>", "", t))
+    out = {}
+    for tr in re.findall(r"<tr>.*?</tr>", t, re.S):
+        code = re.search(r"（(\d{6})）", tr)
+        cell = re.search(r'data-label="限额"[^>]*>(.*?)</td>', tr, re.S)
+        if not code or not cell:
+            continue
+        text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", cell.group(1))))
+        d = re.search(r"直销([\d.]+万?元)", text)
+        n = re.search(r'data-label="公告"[^>]*>\s*<a href="(https://[^"]+)"[^>]*>\s*(20\d\d-\d\d-\d\d)', tr)
+        out[code.group(1)] = {"limit": yuan(d.group(1)) if d else None,
+                              "notice": {"date": n.group(2), "url": html.unescape(n.group(1))} if n else None}
+    if not day:
+        raise ValueError("没找到数据日期，页面版式可能变了")
+    return day.group(1), out
+
+
+def update_direct(data):
+    day, rows = fetch_direct()
+    hit = [f for f in data["funds"] if f["code"] in rows]
+    # 覆盖不全或一只单独的直销额度都没有，多半是版式变了：宁可保留旧值，也不要整表清空
+    if len(hit) < len(data["funds"]) * 0.8 or not any(rows[f["code"]]["limit"] for f in hit):
+        raise ValueError(f"只匹配到 {len(hit)}/{len(data['funds'])} 只，或没有直销额度")
+    if day < (data.get("direct_updated_at") or ""):
+        raise ValueError(f"数据日期 {day} 比已有的还旧")
+    for f in hit:
+        r = rows[f["code"]]
+        if f.get("direct_limit") != r["limit"]:
+            print(f"[DIRECT] {f['code']} {f['name']} {f.get('direct_limit')} -> {r['limit']}")
+        f["direct_limit"], f["direct_notice"] = r["limit"], r["notice"]
+    data["direct_updated_at"] = day
+    return len(hit)
+
+
 def main():
     with open(DATA_FILE, encoding="utf-8") as f:
         data = json.load(f)
@@ -142,8 +193,27 @@ def main():
         except Exception as e:
             print(f"[KEEP] {fund['code']} {fund['name']} 保留旧数据: {e}")
 
+    now = datetime.now(BJ)
+    try:
+        d = get_datas(API.format(code=WATCH))
+        data["watch"] = {"code": WATCH, "status_raw": d.get("SGZT"), "date": now.strftime("%Y-%m-%d")}
+    except Exception as e:
+        print(f"[KEEP] {WATCH} 保留旧数据: {e}")
+
+    stamp = now.isoformat(timespec="seconds")
+    last = {s["name"]: s.get("updated") for s in data.get("sources", [])}
+    n1 = "天天基金 申购状态"
+    sources = [{"name": n1, "ok": ok > 0, "count": ok, "updated": stamp if ok else last.get(n1)}]
+    n2 = "安鑫乐 直销限额"
+    try:
+        sources.append({"name": n2, "ok": True, "count": update_direct(data), "updated": stamp})
+    except Exception as e:
+        print(f"[KEEP] 直销限额停在 {data.get('direct_updated_at')}: {e}")
+        sources.append({"name": n2, "ok": False, "count": 0, "updated": last.get(n2), "error": str(e)[:160]})
+    data["sources"] = sources
+
     if ok:
-        data["updated_at"] = datetime.now(BJ).strftime("%Y-%m-%d %H:%M")
+        data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     print(f"done: {ok}/{len(data['funds'])} updated")
