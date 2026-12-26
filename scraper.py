@@ -27,6 +27,7 @@ PAGE_BASIC = "https://fundf10.eastmoney.com/jbgk_{code}.html"
 PAGE_TRACK = "https://fundf10.eastmoney.com/tsdata_{code}.html"
 PAGE_DIRECT = "https://anxinletech.com/instrument-qdii.html"
 WATCH = "017436"            # 不在总表里、只在页面卡片里提到的华宝纳斯达克精选
+STALE_DAYS = 3
 BJ = timezone(timedelta(hours=8))
 HEADERS = {"User-Agent": "curl/8.7.1", "Accept": "*/*"}
 PAUSE = 0.4  # 请求间隔，防止被限流
@@ -137,11 +138,18 @@ def fetch_direct():
         text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", cell.group(1))))
         d = re.search(r"直销([\d.]+万?元)", text)
         n = re.search(r'data-label="公告"[^>]*>\s*<a href="(https://[^"]+)"[^>]*>\s*(20\d\d-\d\d-\d\d)', tr)
-        out[code.group(1)] = {"limit": yuan(d.group(1)) if d else None,
+        st = re.search(r'data-label="状态"[^>]*>(.*?)</td>', tr, re.S)
+        ag = re.search(r"代销([\d.]+万?元)", text)
+        out[code.group(1)] = {"status": parse_sgzt(re.sub(r"<[^>]+>|✓.*|\s", "", st.group(1)))[0] if st else None,
+                              "agency": yuan(ag.group(1)) if ag else None if "销" in text else yuan(text), "limit": yuan(d.group(1)) if d else None,
                               "notice": {"date": n.group(2), "url": html.unescape(n.group(1))} if n else None}
     if not day:
         raise ValueError("没找到数据日期，页面版式可能变了")
     return day.group(1), out
+
+
+def days_old(day):
+    return (datetime.now(BJ).date() - datetime.strptime(day, "%Y-%m-%d").date()).days if day else 999
 
 
 def update_direct(data):
@@ -157,6 +165,11 @@ def update_direct(data):
         if f.get("direct_limit") != r["limit"]:
             print(f"[DIRECT] {f['code']} {f['name']} {f.get('direct_limit')} -> {r['limit']}")
         f["direct_limit"], f["direct_notice"] = r["limit"], r["notice"]
+        # 天天基金接口在 GitHub 机器上会随机 403：某只超过 STALE_DAYS 天没拿到，就用这里的公告口径补上代销状态
+        if r["status"] in ("限额", "开放", "暂停") and days_old(f.get("limit_date")) > STALE_DAYS:
+            f["status"], f["agency_limit"] = r["status"], None if r["status"] == "暂停" else r["agency"]
+            f["status_raw"], f["limit_date"], f["limit_src"] = r["status"] + "申购", day, "安鑫乐"
+            print(f"[FALLBACK] {f['code']} {f['name']} {f['status']} {f['agency_limit']}")
     data["direct_updated_at"] = day
     return len(hit)
 
@@ -188,6 +201,7 @@ def main():
             fund["nav_date"] = d.get("FSRQ") or fund.get("nav_date")
             if d.get("ENDNAV"):
                 fund["size"] = round(float(d["ENDNAV"]) / 1e8, 1)
+            fund["limit_date"], fund["limit_src"] = datetime.now(BJ).strftime("%Y-%m-%d"), "天天基金"
             ok += 1
             print(f"[OK] {fund['code']} {fund['name']} {d.get('SGZT')}")
         except Exception as e:

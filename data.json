@@ -81,7 +81,9 @@
       "direct_notice": {
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/270042,AN202612041832362004.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "006479",
@@ -110,7 +112,9 @@
       "direct_notice": {
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/006479,AN202612041832362004.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "021778",
@@ -139,7 +143,9 @@
       "direct_notice": {
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/021778,AN202612041832362004.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "000834",
@@ -168,7 +174,9 @@
       "direct_notice": {
         "date": "2026-11-27",
         "url": "https://fund.eastmoney.com/gonggao/000834,AN202611271832088827.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "008971",
@@ -197,7 +205,9 @@
       "direct_notice": {
         "date": "2026-11-27",
         "url": "https://fund.eastmoney.com/gonggao/008971,AN202611271832088827.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "161130",
@@ -226,7 +236,9 @@
       "direct_notice": {
         "date": "2026-03-19",
         "url": "https://fund.eastmoney.com/gonggao/161130,AN202603181820618456.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "012870",
@@ -255,7 +267,9 @@
       "direct_notice": {
         "date": "2026-03-19",
         "url": "https://fund.eastmoney.com/gonggao/012870,AN202603181820618456.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "539001",
@@ -284,7 +298,9 @@
       "direct_notice": {
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/539001,AN202608191828132673.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "012752",
@@ -313,7 +329,9 @@
       "direct_notice": {
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/012752,AN202608191828132673.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "023422",
@@ -342,7 +360,9 @@
       "direct_notice": {
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/023422,AN202608191828132673.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "040046",
@@ -371,7 +391,9 @@
       "direct_notice": {
         "date": "2026-10-20",
         "url": "https://fund.eastmoney.com/gonggao/040046,AN202610201830698096.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "014978",
@@ -400,7 +422,9 @@
       "direct_notice": {
         "date": "2026-10-20",
         "url": "https://fund.eastmoney.com/gonggao/014978,AN202610201830698096.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "015299",
@@ -429,7 +453,9 @@
       "direct_notice": {
         "date": "2026-08-07",
         "url": "https://fund.eastmoney.com/gonggao/015299,AN202608071827734257.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "015300",
@@ -458,7 +484,9 @@
       "direct_notice": {
         "date": "2026-08-07",
         "url": "https://fund.eastmoney.com/gonggao/015300,AN202608071827734257.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016055",
@@ -487,7 +515,9 @@
       "direct_notice": {
         "date": "2025-09-27",
         "url": "https://fund.eastmoney.com/gonggao/016055,AN202509271751405684.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016057",
@@ -516,7 +546,9 @@
       "direct_notice": {
         "date": "2025-09-27",
         "url": "https://fund.eastmoney.com/gonggao/016057,AN202509271751405684.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "024237",
@@ -545,7 +577,9 @@
       "direct_notice": {
         "date": "2025-11-21",
         "url": "https://fund.eastmoney.com/gonggao/024237,AN202511211785379194.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016452",
@@ -574,7 +608,9 @@
       "direct_notice": {
         "date": "2026-07-08",
         "url": "https://fund.eastmoney.com/gonggao/016452,AN202607081826816306.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016453",
@@ -603,7 +639,9 @@
       "direct_notice": {
         "date": "2026-07-08",
         "url": "https://fund.eastmoney.com/gonggao/016453,AN202607081826816306.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "021000",
@@ -632,7 +670,9 @@
       "direct_notice": {
         "date": "2026-07-20",
         "url": "https://fund.eastmoney.com/gonggao/021000,AN202607201827139668.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016532",
@@ -661,7 +701,9 @@
       "direct_notice": {
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/016532,AN202602031819507007.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "016533",
@@ -690,7 +732,9 @@
       "direct_notice": {
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/016533,AN202602031819507007.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "021838",
@@ -719,7 +763,9 @@
       "direct_notice": {
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/021838,AN202602031819507007.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "018043",
@@ -748,7 +794,9 @@
       "direct_notice": {
         "date": "2026-09-18",
         "url": "https://fund.eastmoney.com/gonggao/018043,AN202609181829590491.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "018044",
@@ -777,7 +825,9 @@
       "direct_notice": {
         "date": "2026-09-18",
         "url": "https://fund.eastmoney.com/gonggao/018044,AN202609181829590491.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "022525",
@@ -806,7 +856,9 @@
       "direct_notice": {
         "date": "2026-09-28",
         "url": "https://fund.eastmoney.com/gonggao/022525,AN202609181829590491.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "018966",
@@ -835,7 +887,9 @@
       "direct_notice": {
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/018966,AN202609241829835607.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "018967",
@@ -864,7 +918,9 @@
       "direct_notice": {
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/018967,AN202609241829835607.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "021773",
@@ -893,7 +949,9 @@
       "direct_notice": {
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/021773,AN202609241829835607.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019172",
@@ -922,7 +980,9 @@
       "direct_notice": {
         "date": "2026-07-27",
         "url": "https://fund.eastmoney.com/gonggao/019172,AN202607241827315717.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019173",
@@ -951,7 +1011,9 @@
       "direct_notice": {
         "date": "2026-07-27",
         "url": "https://fund.eastmoney.com/gonggao/019173,AN202607241827315717.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019441",
@@ -980,7 +1042,9 @@
       "direct_notice": {
         "date": "2026-12-11",
         "url": "https://fund.eastmoney.com/gonggao/019441,AN202612111832598295.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019442",
@@ -1009,7 +1073,9 @@
       "direct_notice": {
         "date": "2026-12-11",
         "url": "https://fund.eastmoney.com/gonggao/019442,AN202612111832598295.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019524",
@@ -1038,7 +1104,9 @@
       "direct_notice": {
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/019524,AN202609221829732369.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019525",
@@ -1067,7 +1135,9 @@
       "direct_notice": {
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/019525,AN202609221829732369.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "022664",
@@ -1096,7 +1166,9 @@
       "direct_notice": {
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/022664,AN202609221829732369.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019547",
@@ -1125,7 +1197,9 @@
       "direct_notice": {
         "date": "2026-10-14",
         "url": "https://fund.eastmoney.com/gonggao/019547,AN202610141830429114.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019548",
@@ -1154,7 +1228,9 @@
       "direct_notice": {
         "date": "2026-10-14",
         "url": "https://fund.eastmoney.com/gonggao/019548,AN202610141830429114.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019736",
@@ -1183,7 +1259,9 @@
       "direct_notice": {
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/019736,AN202609241829831132.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "019737",
@@ -1212,7 +1290,9 @@
       "direct_notice": {
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/019737,AN202609241829831132.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     },
     {
       "code": "160213",
@@ -1241,7 +1321,9 @@
       "direct_notice": {
         "date": "2026-12-12",
         "url": "https://fund.eastmoney.com/gonggao/160213,AN202612121832640380.html"
-      }
+      },
+      "limit_date": "2026-12-26",
+      "limit_src": "天天基金"
     }
   ],
   "watch": {

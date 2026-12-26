@@ -1185,7 +1185,9 @@ const KIT = (() => {
     more.textContent = `全部 ${rows.length} 只 →`;
     const open = DATA.funds.filter(f => f.status !== '暂停').length;
     document.getElementById('fund-note').textContent =
-      `共 ${DATA.funds.length} 只人民币份额，可申购 ${open} 只。${directAsof()}，"同代销"表示公告没有给直销单独的额度。`;
+      `共 ${DATA.funds.length} 只人民币份额，可申购 ${open} 只。${directAsof()}，"同代销"表示公告没有给直销单独的额度。`
+      + (() => { const d = (DATA.updated_at || '').slice(0, 10), old = DATA.funds.filter(f => f.limit_date && f.limit_date < d);
+        return old.length ? `有 ${old.length} 只今天没取到代销限额，沿用最早 ${old.map(f => f.limit_date).sort()[0]} 的数据，点开可看每只的日期。` : ''; })();
   }
 
   document.getElementById('filters').addEventListener('click', e => {
@@ -1236,7 +1238,7 @@ const KIT = (() => {
         : `<b>${fmt(limitOf(f))} 元</b><span class="muted">每日可买上限${r ? ` · 公司评分 ${Math.round(r.total)} 分` : ''}</span>`,
       body: KIT.sec('申购限额', KIT.kv([['状态', f.status], ['代销 / 日', paused ? '—' : f.direct_only ? '不代销' : f.agency_limit != null ? fmt(f.agency_limit) + ' 元' : ''],
           ['直销 / 日', paused ? '—' : f.direct_limit === 0 ? '暂停' : f.direct_limit ? fmt(f.direct_limit) + ' 元' : '同代销'], ['代销平台定投', f.direct_only ? '不代销' : f.dt_open ? '可以' : '暂不可'], ['申购费率（天天基金）', f.rate]])
-          + (f.status_raw ? `<p class="note">天天基金原文：${f.status_raw}<br>${directAsof()}${f.direct_notice ? `，依据 <a href="${f.direct_notice.url}" target="_blank" rel="noopener">${f.direct_notice.date} 公告</a>` : ''}</p>` : ''))
+          + (f.status_raw ? `<p class="note">${f.limit_src || '天天基金'}：${f.status_raw}${f.limit_date ? `（${f.limit_date}）` : ''}<br>${directAsof()}${f.direct_notice ? `，依据 <a href="${f.direct_notice.url}" target="_blank" rel="noopener">${f.direct_notice.date} 公告</a>` : ''}</p>` : ''))
         + KIT.sec('费用与规模', KIT.kv([['管理费', f.mgmt_fee != null ? f.mgmt_fee + '%' : ''], ['托管费', f.custody_fee != null ? f.custody_fee + '%' : ''],
           ['年费合计', fee != null ? fee.toFixed(2) + '%' : ''], ['规模', f.size != null ? f.size + ' 亿' : ''], ['年化跟踪误差', f.tracking_error != null ? f.tracking_error + '%' : '']]))
         + KIT.sec('净值与份额', KIT.kv([['单位净值', f.nav ? `${f.nav}` : ''], ['净值日期', f.nav_date], ['当前份额', yi(f.shares_now)], ['份额日期', f.shares_date],
