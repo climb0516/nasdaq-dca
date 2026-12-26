@@ -622,11 +622,11 @@
   <section id="plan">
     <div class="sec-head">
       <h2 class="sec-title">每日定投方案（满额版）</h2>
-      <p class="sec-sub">金额 = 该渠道最新单日上限，每天随公告自动更新。</p>
+      <p class="sec-sub">金额 = 该渠道最新单日上限，每天随公告自动更新。<span id="plan-asof"></span></p>
     </div>
     <div id="plan-body"></div>
     <p class="note" id="plan-hint"></p>
-    <p class="note">基金暂停申购时自动标灰并从合计中扣除。大成 / 万家 / 建信只走直销、不在支付宝重复买，避免"全渠道合并限额"导致拒单。</p>
+    <p class="note">基金暂停申购时自动标灰并从合计中扣除。广发 F / 大成 / 万家 / 建信只走直销、不在支付宝重复买，避免"全渠道合并限额"导致拒单。</p>
   </section>
 
   <!-- 按预算缩减 -->
@@ -639,6 +639,7 @@
       <div class="row budget-row"><div class="row-val">≈ 1,000 元</div><div class="row-title">只开南方基金 App：021000 每天 50 元</div></div>
       <div class="row budget-row"><div class="row-val">≈ 3,000 元</div><div class="row-title">021000 每天 100 元 + 大成 000834 每天 50 元</div></div>
       <div class="row budget-row"><div class="row-val">≈ 5,000 元</div><div class="row-title">021000 每天 200 元 + 大成 000834 每天 50 元</div></div>
+      <div class="row budget-row"><div class="row-val">≈ 8,400 元</div><div class="row-title">021000 每天 200 元 + 广发 021778 每天 200 元</div></div>
       <div class="row budget-row"><div class="row-val" id="budget-full">满额</div><div class="row-title">上面的满额版（按当前限额算）</div></div>
     </div>
   </section>
@@ -1004,6 +1005,7 @@ const KIT = (() => {
     const inPlan = new Set(DATA.plan.map(p => p.code)), planCo = new Set(DATA.plan.map(p => byCode[p.code]?.company));
     const extra = DATA.funds.filter(f => !inPlan.has(f.code) && !planCo.has(f.company) && f.status !== '暂停' && f.direct_limit >= 50);
     document.getElementById('plan-hint').innerHTML = extra.length ? `方案之外还有直销额度：${extra.map(f => `<a href="#/item/fund/${f.code}">${f.name}（${f.code}）每日 ${fmt(f.direct_limit)} 元</a>`).join('、')}。` : '';
+    document.getElementById('plan-asof').textContent = `代销限额更新于 ${(DATA.updated_at || '—').slice(0, 10)}，${directAsof()}。`;
     document.getElementById('budget-full').textContent = `≈ ${fmt(Math.round(total * 21 / 100) * 100)} 元`;
     document.getElementById('plan-body').innerHTML = html;
     document.getElementById('sum-day').textContent = `¥${fmt(total)}`;
