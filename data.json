@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:59",
+  "updated_at": "2027-01-02 15:39",
   "direct_updated_at": "2026-12-31",
   "plan": [
     {
@@ -74,9 +74,9 @@
       "nav": "7.5062",
       "nav_date": "2026-12-30",
       "size": 122.8,
-      "fav_count": 425724.0,
+      "fav_count": 426107.0,
       "dt_count": 539742.0,
-      "avg_hold": 292.19,
+      "avg_hold": 292.2,
       "shares_now": 1444828288.11,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 1381805987.97,
@@ -87,7 +87,7 @@
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/270042,AN202612041832362004.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -105,9 +105,9 @@
       "nav": "7.3702",
       "nav_date": "2026-12-30",
       "size": 64.6,
-      "fav_count": 215419.0,
+      "fav_count": 215596.0,
       "dt_count": 178945.0,
-      "avg_hold": 179.53,
+      "avg_hold": 179.57,
       "shares_now": 780957498.57,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 880684033.24,
@@ -118,7 +118,7 @@
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/006479,AN202612041832362004.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -136,7 +136,7 @@
       "nav": "7.475",
       "nav_date": "2026-12-30",
       "size": 24.6,
-      "fav_count": 8383.0,
+      "fav_count": 8422.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 254664437.58,
@@ -149,7 +149,7 @@
         "date": "2026-12-04",
         "url": "https://fund.eastmoney.com/gonggao/021778,AN202612041832362004.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -167,9 +167,9 @@
       "nav": "5.7444",
       "nav_date": "2026-12-30",
       "size": 49.6,
-      "fav_count": 194880.0,
-      "dt_count": 421372.0,
-      "avg_hold": 297.03,
+      "fav_count": 195041.0,
+      "dt_count": 401449.0,
+      "avg_hold": 297.01,
       "shares_now": 750159072.34,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 714464209.08,
@@ -180,7 +180,7 @@
         "date": "2026-11-27",
         "url": "https://fund.eastmoney.com/gonggao/000834,AN202611271832088827.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -198,8 +198,8 @@
       "nav": "5.6853",
       "nav_date": "2026-12-30",
       "size": 11.1,
-      "fav_count": 38667.0,
-      "dt_count": 137853.0,
+      "fav_count": 38723.0,
+      "dt_count": 131545.0,
       "avg_hold": 117.18,
       "shares_now": 171941753.84,
       "shares_date": "2026-06-30",
@@ -211,7 +211,7 @@
         "date": "2026-11-27",
         "url": "https://fund.eastmoney.com/gonggao/008971,AN202611271832088827.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -225,13 +225,13 @@
       "direct_limit": null,
       "direct_only": false,
       "dt_open": false,
-      "rate": "0.12%",
+      "rate": "0.03%",
       "nav": "4.1404",
       "nav_date": "2026-12-30",
       "size": 17.4,
-      "fav_count": 82132.0,
+      "fav_count": 82199.0,
       "dt_count": 0.0,
-      "avg_hold": 284.69,
+      "avg_hold": 284.76,
       "shares_now": 389850569.47,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 260205913.6,
@@ -242,7 +242,7 @@
         "date": "2026-03-19",
         "url": "https://fund.eastmoney.com/gonggao/161130,AN202603181820618456.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -260,9 +260,9 @@
       "nav": "4.0635",
       "nav_date": "2026-12-30",
       "size": 1.6,
-      "fav_count": 12003.0,
+      "fav_count": 12008.0,
       "dt_count": 0.0,
-      "avg_hold": 151.72,
+      "avg_hold": 151.86,
       "shares_now": 40126951.51,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 9645902.51,
@@ -273,7 +273,7 @@
         "date": "2026-03-19",
         "url": "https://fund.eastmoney.com/gonggao/012870,AN202603181820618456.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -287,13 +287,13 @@
       "direct_limit": 50,
       "direct_only": false,
       "dt_open": true,
-      "rate": "0.12%",
+      "rate": "0.03%",
       "nav": "3.2039",
       "nav_date": "2026-12-30",
       "size": 43.7,
-      "fav_count": 92579.0,
-      "dt_count": 381694.0,
-      "avg_hold": 177.9,
+      "fav_count": 92822.0,
+      "dt_count": 364261.0,
+      "avg_hold": 177.88,
       "shares_now": 613692135.08,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 237870464.19,
@@ -304,7 +304,7 @@
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/539001,AN202608191828132673.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -322,9 +322,9 @@
       "nav": "3.0973",
       "nav_date": "2026-12-30",
       "size": 23.6,
-      "fav_count": 55870.0,
-      "dt_count": 183849.0,
-      "avg_hold": 126.42,
+      "fav_count": 56009.0,
+      "dt_count": 175617.0,
+      "avg_hold": 126.4,
       "shares_now": 375238084.48,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 184752852.55,
@@ -335,7 +335,7 @@
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/012752,AN202608191828132673.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -353,9 +353,9 @@
       "nav": "3.112",
       "nav_date": "2026-12-30",
       "size": 1.2,
-      "fav_count": 10870.0,
-      "dt_count": 78976.0,
-      "avg_hold": 70.92,
+      "fav_count": 11001.0,
+      "dt_count": 75589.0,
+      "avg_hold": 70.87,
       "shares_now": 14953264.55,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 1575557.16,
@@ -366,7 +366,7 @@
         "date": "2026-08-19",
         "url": "https://fund.eastmoney.com/gonggao/023422,AN202608191828132673.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -380,13 +380,13 @@
       "direct_limit": null,
       "direct_only": false,
       "dt_open": false,
-      "rate": "0.12%",
+      "rate": "0.03%",
       "nav": "7.5645",
       "nav_date": "2026-12-30",
       "size": 63.4,
-      "fav_count": 211539.0,
+      "fav_count": 211653.0,
       "dt_count": 0.0,
-      "avg_hold": 268.9,
+      "avg_hold": 268.91,
       "shares_now": 683684990.32,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 681812894.48,
@@ -397,7 +397,7 @@
         "date": "2026-10-20",
         "url": "https://fund.eastmoney.com/gonggao/040046,AN202610201830698096.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -415,9 +415,9 @@
       "nav": "7.4038",
       "nav_date": "2026-12-30",
       "size": 15.1,
-      "fav_count": 56762.0,
+      "fav_count": 56776.0,
       "dt_count": 0.0,
-      "avg_hold": 138.92,
+      "avg_hold": 138.94,
       "shares_now": 161888668.62,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 183829808.73,
@@ -428,7 +428,7 @@
         "date": "2026-10-20",
         "url": "https://fund.eastmoney.com/gonggao/014978,AN202610201830698096.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -442,11 +442,11 @@
       "direct_limit": null,
       "direct_only": false,
       "dt_open": false,
-      "rate": "0.12%",
+      "rate": "0.03%",
       "nav": "1.8931",
       "nav_date": "2026-12-30",
       "size": 3.3,
-      "fav_count": 18755.0,
+      "fav_count": 18787.0,
       "dt_count": 0.0,
       "avg_hold": 183.92,
       "shares_now": 153677212.42,
@@ -459,7 +459,7 @@
         "date": "2026-08-07",
         "url": "https://fund.eastmoney.com/gonggao/015299,AN202608071827734257.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -477,7 +477,7 @@
       "nav": "1.8666",
       "nav_date": "2026-12-30",
       "size": 1.6,
-      "fav_count": 16349.0,
+      "fav_count": 16355.0,
       "dt_count": 0.0,
       "avg_hold": 81.81,
       "shares_now": 81048413.24,
@@ -490,7 +490,7 @@
         "date": "2026-08-07",
         "url": "https://fund.eastmoney.com/gonggao/015300,AN202608071827734257.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -508,9 +508,9 @@
       "nav": "1.9712",
       "nav_date": "2026-12-30",
       "size": 14.6,
-      "fav_count": 24757.0,
+      "fav_count": 24789.0,
       "dt_count": 0.0,
-      "avg_hold": 172.9,
+      "avg_hold": 172.96,
       "shares_now": 690439701.3,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 532126950.19,
@@ -521,7 +521,7 @@
         "date": "2025-09-27",
         "url": "https://fund.eastmoney.com/gonggao/016055,AN202509271751405684.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -539,7 +539,7 @@
       "nav": "1.9436",
       "nav_date": "2026-12-30",
       "size": 6.7,
-      "fav_count": 16272.0,
+      "fav_count": 16288.0,
       "dt_count": 0.0,
       "avg_hold": 79.32,
       "shares_now": 328745805.96,
@@ -552,7 +552,7 @@
         "date": "2025-09-27",
         "url": "https://fund.eastmoney.com/gonggao/016057,AN202509271751405684.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -570,7 +570,7 @@
       "nav": "1.966",
       "nav_date": "2026-12-30",
       "size": 1.6,
-      "fav_count": 1289.0,
+      "fav_count": 1291.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 78379305.98,
@@ -583,7 +583,7 @@
         "date": "2025-11-21",
         "url": "https://fund.eastmoney.com/gonggao/024237,AN202511211785379194.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -601,9 +601,9 @@
       "nav": "2.1216",
       "nav_date": "2026-12-30",
       "size": 67.3,
-      "fav_count": 135281.0,
-      "dt_count": 750174.0,
-      "avg_hold": 121.05,
+      "fav_count": 135471.0,
+      "dt_count": 715824.0,
+      "avg_hold": 121.16,
       "shares_now": 2632155072.24,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 590830954.5,
@@ -614,7 +614,7 @@
         "date": "2026-12-30",
         "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833378582.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -632,9 +632,9 @@
       "nav": "2.1115",
       "nav_date": "2026-12-30",
       "size": 46.5,
-      "fav_count": 91453.0,
-      "dt_count": 319864.0,
-      "avg_hold": 105.12,
+      "fav_count": 91542.0,
+      "dt_count": 305265.0,
+      "avg_hold": 105.15,
       "shares_now": 2057162940.08,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 1006506824.52,
@@ -645,7 +645,7 @@
         "date": "2026-12-30",
         "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833378582.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -663,7 +663,7 @@
       "nav": "2.1215",
       "nav_date": "2026-12-30",
       "size": 40.8,
-      "fav_count": 8054.0,
+      "fav_count": 8087.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 1328991135.6,
@@ -676,7 +676,7 @@
         "date": "2026-12-30",
         "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833378582.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -694,9 +694,9 @@
       "nav": "2.0269",
       "nav_date": "2026-12-30",
       "size": 19.9,
-      "fav_count": 35060.0,
+      "fav_count": 35104.0,
       "dt_count": 0.0,
-      "avg_hold": 161.84,
+      "avg_hold": 161.97,
       "shares_now": 929995499.31,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 747268744.99,
@@ -707,7 +707,7 @@
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/016532,AN202602031819507007.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -725,7 +725,7 @@
       "nav": "2.0023",
       "nav_date": "2026-12-30",
       "size": 15.4,
-      "fav_count": 27981.0,
+      "fav_count": 27997.0,
       "dt_count": 0.0,
       "avg_hold": 123.64,
       "shares_now": 742482216.01,
@@ -738,7 +738,7 @@
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/016533,AN202602031819507007.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -756,7 +756,7 @@
       "nav": "2.0082",
       "nav_date": "2026-12-30",
       "size": 0.2,
-      "fav_count": 1165.0,
+      "fav_count": 1171.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 10976281.83,
@@ -769,7 +769,7 @@
         "date": "2026-02-03",
         "url": "https://fund.eastmoney.com/gonggao/021838,AN202602031819507007.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -787,9 +787,9 @@
       "nav": "1.8895",
       "nav_date": "2026-12-30",
       "size": 32.4,
-      "fav_count": 62704.0,
+      "fav_count": 62757.0,
       "dt_count": 0.0,
-      "avg_hold": 140.31,
+      "avg_hold": 140.4,
       "shares_now": 1467178099.17,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 987016895.04,
@@ -800,7 +800,7 @@
         "date": "2026-09-18",
         "url": "https://fund.eastmoney.com/gonggao/018043,AN202609181829590491.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -818,9 +818,9 @@
       "nav": "1.8724",
       "nav_date": "2026-12-30",
       "size": 31.7,
-      "fav_count": 52840.0,
+      "fav_count": 52865.0,
       "dt_count": 0.0,
-      "avg_hold": 107.59,
+      "avg_hold": 107.63,
       "shares_now": 1410909707.5,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 1574988392.16,
@@ -831,7 +831,7 @@
         "date": "2026-09-18",
         "url": "https://fund.eastmoney.com/gonggao/018044,AN202609181829590491.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -849,7 +849,7 @@
       "nav": "1.8684",
       "nav_date": "2026-12-30",
       "size": 1.6,
-      "fav_count": 4068.0,
+      "fav_count": 4121.0,
       "dt_count": 0.0,
       "avg_hold": null,
       "shares_now": 82303819.08,
@@ -862,7 +862,7 @@
         "date": "2026-09-28",
         "url": "https://fund.eastmoney.com/gonggao/022525,AN202609181829590491.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -880,9 +880,9 @@
       "nav": "1.5114",
       "nav_date": "2026-12-30",
       "size": 20.4,
-      "fav_count": 35915.0,
+      "fav_count": 35947.0,
       "dt_count": 0.0,
-      "avg_hold": 109.48,
+      "avg_hold": 109.56,
       "shares_now": 963943204.64,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 342857143.66,
@@ -893,7 +893,7 @@
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/018966,AN202609241829835607.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -911,9 +911,9 @@
       "nav": "1.4912",
       "nav_date": "2026-12-30",
       "size": 11.6,
-      "fav_count": 30638.0,
+      "fav_count": 30654.0,
       "dt_count": 0.0,
-      "avg_hold": 92.53,
+      "avg_hold": 92.55,
       "shares_now": 661880718.82,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 499627806.24,
@@ -924,7 +924,7 @@
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/018967,AN202609241829835607.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -942,9 +942,9 @@
       "nav": "1.5078",
       "nav_date": "2026-12-30",
       "size": 4.7,
-      "fav_count": 18277.0,
+      "fav_count": 18282.0,
       "dt_count": 0.0,
-      "avg_hold": 98.97,
+      "avg_hold": 99.02,
       "shares_now": 215236022.74,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 169621250.38,
@@ -955,7 +955,7 @@
         "date": "2026-09-24",
         "url": "https://fund.eastmoney.com/gonggao/021773,AN202609241829835607.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -973,9 +973,9 @@
       "nav": "1.6257",
       "nav_date": "2026-12-30",
       "size": 32.0,
-      "fav_count": 92416.0,
-      "dt_count": 380800.0,
-      "avg_hold": 117.09,
+      "fav_count": 92461.0,
+      "dt_count": 355429.0,
+      "avg_hold": 117.07,
       "shares_now": 1649975606.32,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 391270027.91,
@@ -986,7 +986,7 @@
         "date": "2026-07-27",
         "url": "https://fund.eastmoney.com/gonggao/019172,AN202607241827315717.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1004,9 +1004,9 @@
       "nav": "1.6092",
       "nav_date": "2026-12-30",
       "size": 11.1,
-      "fav_count": 38924.0,
-      "dt_count": 120557.0,
-      "avg_hold": 76.68,
+      "fav_count": 38933.0,
+      "dt_count": 112669.0,
+      "avg_hold": 76.69,
       "shares_now": 605644650.22,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 238346953.75,
@@ -1017,7 +1017,7 @@
         "date": "2026-07-27",
         "url": "https://fund.eastmoney.com/gonggao/019173,AN202607241827315717.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1035,9 +1035,9 @@
       "nav": "1.5677",
       "nav_date": "2026-12-30",
       "size": 14.9,
-      "fav_count": 48614.0,
-      "dt_count": 299467.0,
-      "avg_hold": 100.24,
+      "fav_count": 48824.0,
+      "dt_count": 285956.0,
+      "avg_hold": 100.34,
       "shares_now": 559025737.51,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 177046252.32,
@@ -1048,7 +1048,7 @@
         "date": "2026-12-11",
         "url": "https://fund.eastmoney.com/gonggao/019441,AN202612111832598295.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1066,9 +1066,9 @@
       "nav": "1.5566",
       "nav_date": "2026-12-30",
       "size": 7.0,
-      "fav_count": 29280.0,
-      "dt_count": 132485.0,
-      "avg_hold": 97.62,
+      "fav_count": 29391.0,
+      "dt_count": 126612.0,
+      "avg_hold": 97.55,
       "shares_now": 249223625.97,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 142359719.31,
@@ -1079,7 +1079,7 @@
         "date": "2026-12-11",
         "url": "https://fund.eastmoney.com/gonggao/019442,AN202612111832598295.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1097,9 +1097,9 @@
       "nav": "1.5326",
       "nav_date": "2026-12-30",
       "size": 8.1,
-      "fav_count": 27821.0,
-      "dt_count": 122589.0,
-      "avg_hold": 138.79,
+      "fav_count": 27984.0,
+      "dt_count": 117291.0,
+      "avg_hold": 138.9,
       "shares_now": 480590370.6,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 363259559.6,
@@ -1110,7 +1110,7 @@
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/019524,AN202609221829732369.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1128,9 +1128,9 @@
       "nav": "1.5185",
       "nav_date": "2026-12-30",
       "size": 6.0,
-      "fav_count": 22364.0,
-      "dt_count": 28795.0,
-      "avg_hold": 105.97,
+      "fav_count": 22450.0,
+      "dt_count": 27499.0,
+      "avg_hold": 105.98,
       "shares_now": 379310452.19,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 470256713.79,
@@ -1141,7 +1141,7 @@
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/019525,AN202609221829732369.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1159,9 +1159,9 @@
       "nav": "1.5301",
       "nav_date": "2026-12-30",
       "size": 0.6,
-      "fav_count": 7270.0,
-      "dt_count": 15388.0,
-      "avg_hold": 96.94,
+      "fav_count": 7309.0,
+      "dt_count": 14718.0,
+      "avg_hold": 96.85,
       "shares_now": 35245542.54,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 8648139.56,
@@ -1172,7 +1172,7 @@
         "date": "2026-09-22",
         "url": "https://fund.eastmoney.com/gonggao/022664,AN202609221829732369.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1190,9 +1190,9 @@
       "nav": "1.4701",
       "nav_date": "2026-12-30",
       "size": 23.2,
-      "fav_count": 36853.0,
+      "fav_count": 36883.0,
       "dt_count": 0.0,
-      "avg_hold": 110.89,
+      "avg_hold": 111.2,
       "shares_now": 1345815443.55,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 602637050.57,
@@ -1203,7 +1203,7 @@
         "date": "2026-10-14",
         "url": "https://fund.eastmoney.com/gonggao/019547,AN202610141830429114.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1221,9 +1221,9 @@
       "nav": "1.4523",
       "nav_date": "2026-12-30",
       "size": 14.5,
-      "fav_count": 26211.0,
+      "fav_count": 26225.0,
       "dt_count": 0.0,
-      "avg_hold": 85.13,
+      "avg_hold": 85.19,
       "shares_now": 946973519.41,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 613112388.87,
@@ -1234,7 +1234,7 @@
         "date": "2026-10-14",
         "url": "https://fund.eastmoney.com/gonggao/019548,AN202610141830429114.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1252,9 +1252,9 @@
       "nav": "1.3852",
       "nav_date": "2026-12-30",
       "size": 14.5,
-      "fav_count": 35937.0,
-      "dt_count": 259951.0,
-      "avg_hold": 105.63,
+      "fav_count": 35944.0,
+      "dt_count": 248503.0,
+      "avg_hold": 105.66,
       "shares_now": 692823443.31,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 326776851.87,
@@ -1265,7 +1265,7 @@
         "date": "2026-12-30",
         "url": "https://fund.eastmoney.com/gonggao/019736,AN202612301833337466.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1283,9 +1283,9 @@
       "nav": "1.3745",
       "nav_date": "2026-12-30",
       "size": 5.5,
-      "fav_count": 27443.0,
-      "dt_count": 137082.0,
-      "avg_hold": 96.72,
+      "fav_count": 27433.0,
+      "dt_count": 131066.0,
+      "avg_hold": 96.65,
       "shares_now": 266090293.7,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 247757390.97,
@@ -1296,7 +1296,7 @@
         "date": "2026-12-30",
         "url": "https://fund.eastmoney.com/gonggao/019737,AN202612301833337466.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     },
     {
@@ -1310,13 +1310,13 @@
       "direct_limit": null,
       "direct_only": false,
       "dt_open": true,
-      "rate": "0.15%",
+      "rate": "0.03%",
       "nav": "4.12",
       "nav_date": "2026-12-30",
       "size": 28.8,
-      "fav_count": 215103.0,
+      "fav_count": 215555.0,
       "dt_count": 168908.0,
-      "avg_hold": 334.19,
+      "avg_hold": 334.14,
       "shares_now": 472284533.89,
       "shares_date": "2026-06-30",
       "shares_1y_ago": 292993564.44,
@@ -1327,27 +1327,27 @@
         "date": "2026-12-12",
         "url": "https://fund.eastmoney.com/gonggao/160213,AN202612121832640380.html"
       },
-      "limit_date": "2027-01-01",
+      "limit_date": "2027-01-02",
       "limit_src": "天天基金"
     }
   ],
   "watch": {
     "code": "017436",
     "status_raw": "限大额(单日投资上限200元)",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "sources": [
     {
       "name": "天天基金 申购状态",
       "ok": true,
       "count": 41,
-      "updated": "2027-01-01T15:59:16+08:00"
+      "updated": "2027-01-02T15:39:13+08:00"
     },
     {
       "name": "安鑫乐 直销限额",
       "ok": true,
       "count": 41,
-      "updated": "2027-01-01T15:59:16+08:00"
+      "updated": "2027-01-02T15:39:13+08:00"
     }
   ]
 }
